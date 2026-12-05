@@ -1,5 +1,5 @@
 # 内容：Gemini (完整增强版)
-# 数量：32条
+# 数量：35条
 DOMAIN,ai.google.dev
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,aistudio.google.com
@@ -18,6 +18,8 @@ DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,waa-pa.clients6.google.com
+DOMAIN,lens.google.com
+DOMAIN,lens.l.google.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,bard.google.com
